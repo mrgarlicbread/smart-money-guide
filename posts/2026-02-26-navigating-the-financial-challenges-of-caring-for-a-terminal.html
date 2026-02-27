@@ -3,65 +3,162 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navigating the Financial Challenges of Caring for a Terminally Ill Child: A Path Forward</title>
+    <title>Navigating the Financial Challenges of Caring for a Terminally Ill Child: A Path Forward — SmartMoneyGuide</title>
     <meta name="description" content="As a parent, there's no greater joy than providing a comfortable and loving home for your children. But when a child is terminally ill, the emotional and financ">
     <meta name="keywords" content="navigating, financial, challenges, caring, terminally, ill, child:, path, forward">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: Georgia, 'Times New Roman', serif;
-            line-height: 1.8;
-            color: #333;
-            background: #fafafa;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+            color: #2d3748;
+            background: #f7f8fc;
         }
+
+        /* NAV */
+        nav {
+            background: #1a202c;
+            padding: 0 24px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .nav-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 60px;
+        }
+        .nav-logo {
+            font-family: 'Merriweather', Georgia, serif;
+            font-size: 1.2em;
+            font-weight: 700;
+            color: #fff;
+            text-decoration: none;
+        }
+        .nav-logo span { color: #48bb78; }
+        .nav-links a {
+            color: #a0aec0;
+            text-decoration: none;
+            font-size: 0.9em;
+            font-weight: 500;
+            margin-left: 28px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: #fff; }
+
+        /* ARTICLE */
         article {
             max-width: 720px;
-            margin: 40px auto;
-            padding: 40px 24px;
+            margin: 48px auto;
+            padding: 48px 40px;
             background: #fff;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            border-radius: 12px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.06);
         }
+        .breadcrumb {
+            font-size: 0.8em;
+            color: #a0aec0;
+            margin-bottom: 24px;
+        }
+        .breadcrumb a {
+            color: #48bb78;
+            text-decoration: none;
+        }
+        .breadcrumb a:hover { text-decoration: underline; }
         h1 {
+            font-family: 'Merriweather', Georgia, serif;
             font-size: 2em;
             line-height: 1.3;
-            margin-bottom: 16px;
-            color: #1a1a1a;
+            margin-bottom: 12px;
+            color: #1a202c;
         }
         .date {
-            color: #888;
-            font-size: 0.9em;
+            color: #a0aec0;
+            font-size: 0.85em;
+            font-weight: 500;
             margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 2px solid #edf2f7;
             display: block;
         }
         h2 {
-            font-size: 1.4em;
-            margin: 32px 0 12px;
-            color: #1a1a1a;
+            font-family: 'Merriweather', Georgia, serif;
+            font-size: 1.35em;
+            margin: 36px 0 14px;
+            color: #1a202c;
+            padding-left: 16px;
+            border-left: 3px solid #48bb78;
         }
         p {
-            margin-bottom: 16px;
+            margin-bottom: 18px;
+            color: #4a5568;
         }
         a {
-            color: #1a73e8;
-            text-decoration: underline;
+            color: #2b6cb0;
+            text-decoration: none;
+            border-bottom: 1px solid #bee3f8;
+            transition: border-color 0.2s, color 0.2s;
         }
         a:hover {
-            color: #0d47a1;
+            color: #2c5282;
+            border-bottom-color: #2b6cb0;
         }
         ul, ol {
-            margin: 12px 0 16px 24px;
+            margin: 14px 0 18px 24px;
+            color: #4a5568;
         }
         li {
-            margin-bottom: 8px;
+            margin-bottom: 10px;
         }
+        strong { color: #2d3748; }
+
+        /* CTA BOX */
+        .cta-box {
+            background: linear-gradient(135deg, #f0fff4 0%, #ebf8ff 100%);
+            border: 1px solid #c6f6d5;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin: 32px 0;
+            font-size: 0.95em;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1a202c;
+            color: #718096;
+            text-align: center;
+            padding: 32px 24px;
+            font-size: 0.85em;
+        }
+        footer a { color: #48bb78; text-decoration: none; }
+
         @media (max-width: 600px) {
-            article { margin: 0; padding: 24px 16px; box-shadow: none; }
-            h1 { font-size: 1.6em; }
+            article { margin: 0; padding: 28px 20px; border-radius: 0; box-shadow: none; }
+            h1 { font-size: 1.5em; }
+            h2 { font-size: 1.2em; }
+            .nav-links { display: none; }
         }
     </style>
 </head>
 <body>
+    <nav>
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-logo">Smart<span>Money</span>Guide</a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#posts">Articles</a>
+            </div>
+        </div>
+    </nav>
+
     <article>
+        <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; Article</div>
         <h1>Navigating the Financial Challenges of Caring for a Terminally Ill Child: A Path Forward</h1>
         <span class="date">February 26, 2026</span>
         <p>As a parent, there's no greater joy than providing a comfortable and loving home for your children. But when a child is terminally ill, the emotional and financial burdens can be overwhelming. The feeling of drowning in expenses, responsibilities, and uncertainty is a harsh reality many families face. If you're struggling to stay afloat, know that you're not alone. With the right guidance, resources, and support, it's possible to find a sense of calm and control amidst the chaos. In this article, we'll explore practical strategies and financial tools to help you navigate the complexities of caring for a terminally ill child.</p>
@@ -86,5 +183,9 @@
 <p>By leveraging these resources and building a strong support network, you can reduce your sense of isolation and increase your sense of control. Remember, you don't have to face the challenges of caring for a terminally ill child alone. With the right guidance, support, and financial tools, you can navigate even the most difficult circumstances and find a sense of peace and stability.</p>
 <p>In conclusion, caring for a terminally ill child is a journey that requires courage, resilience, and determination. By exploring financial assistance programs, maximizing your budget and savings, seeking compensation for caregiving, and building a support network, you can find a sense of calm and control amidst the chaos. Remember to stay informed, stay organized, and stay connected to the resources and support services that can help you navigate this challenging time. With the right mindset and the right tools, you can create a more stable, secure, and loving environment for your child and your entire family.</p>
     </article>
+
+    <footer>
+        &copy; 2026 SmartMoneyGuide. For informational purposes only. Not financial advice.
+    </footer>
 </body>
 </html>
