@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrgarlicbread.github.io/smart-money-guide/sitemap.xml
